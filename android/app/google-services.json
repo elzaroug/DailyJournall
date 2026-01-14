@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "784957944584",
+    "project_id": "daily-journal-94fbe",
+    "storage_bucket": "daily-journal-94fbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784957944584:android:604b873975c15ea51172bd",
+        "android_client_info": {
+          "package_name": "com.example.final_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCryRPJIr3uLw7rGdTgzPQOsjD6fPBTZbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
